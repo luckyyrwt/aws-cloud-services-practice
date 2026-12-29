@@ -1,7 +1,7 @@
 # AWS S3 Operations Using AWS CLI
 
 ## 1. Create an IAM User
-
+ 
 Before configuring AWS CLI, create an IAM user in AWS instead of using the root account.
 
 ### Steps:
