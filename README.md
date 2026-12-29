@@ -1,29 +1,25 @@
-# AWS S3 CLI Practice
+# AWS Cloud Services Practice
 
-## Project Overview
+## About
 
-This repository contains hands-on practice with Amazon S3 using the AWS Management Console and AWS CLI on Windows.
+This repository contains my hands-on AWS learning notes and documentation. It covers different AWS services, their concepts, configurations, practical steps, and CLI commands.
 
-## Services and Tools
+## AWS Services
 
 - Amazon S3
+- Amazon RDS
+- Amazon Aurora
+- Amazon DynamoDB
+
+More AWS services will be added as I continue learning.
+
+## Tools
+
+- AWS Management Console
 - AWS CLI
 - Windows CMD
+- Git & GitHub
 
-## Topics Covered
+## Purpose
 
-- S3 bucket creation
-- AWS CLI configuration
-- File and folder uploads
-- Object listing
-- Object deletion
-- Bucket deletion
-
-## Documentation
-
-- [S3 Bucket Creation](docs/01-s3-bucket-creation.md)
-- [S3 CLI Commands](docs/02-s3-cli-commands.md)
-
-## Learning Outcome
-
-Understanding cloud object storage and managing S3 buckets and objects through the AWS Management Console and AWS CLI.
+To maintain practical notes and documentation of AWS services in one place for learning, revision, and future reference.
