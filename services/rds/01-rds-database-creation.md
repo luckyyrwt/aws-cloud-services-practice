@@ -219,75 +219,17 @@ DELETE FROM table_name
 WHERE id = 1;
 ```
 
-## 6. Amazon RDS Using AWS CLI
 
-Learn to manage RDS instances using AWS CLI.
-
-### Configure AWS CLI
-
-```bash
-aws configure
-```
-
-### List DB Instances
-
-```bash
-aws rds describe-db-instances
-```
-
-### Create a DB Instance
-
-```bash
-aws rds create-db-instance \
-  --db-instance-identifier <DB-INSTANCE-ID> \
-  --db-instance-class <INSTANCE-CLASS> \
-  --engine mysql \
-  --master-username <USERNAME> \
-  --master-user-password <PASSWORD> \
-  --allocated-storage <STORAGE-IN-GB>
-```
-
-### Describe a DB Instance
-
-```bash
-aws rds describe-db-instances \
-  --db-instance-identifier <DB-INSTANCE-ID>
-```
-
-### Delete a DB Instance
-
-```bash
-aws rds delete-db-instance \
-  --db-instance-identifier <DB-INSTANCE-ID> \
-  --skip-final-snapshot
-```
-
-**Note:** These are general command syntaxes. Additional options such as VPC security groups, subnet groups, backups, and public accessibility may be required when creating an actual instance. Do not use real passwords in shared command history or GitHub documentation.
-
-## 7. RDS Backup and Recovery
+## 6. RDS Backup and Recovery
 
 - Automated backups
 - Manual DB snapshots
 - Restore database from snapshot
 - Backup retention period
 
-## 8. Important RDS Concepts
 
-- DB Instance
-- Database Engine
-- DB Instance Identifier
-- DB Instance Class
-- Storage
-- DB Subnet Group
-- VPC
-- Security Group
-- Endpoint
-- Availability Zone
-- Multi-AZ Deployment
-- Automated Backups
-- DB Snapshots
 
-## 9. Important Notes
+## 7. Important Notes
 
 - Amazon RDS is a managed relational database service.
 - MySQL uses port 3306 by default.
