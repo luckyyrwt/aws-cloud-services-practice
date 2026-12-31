@@ -261,12 +261,9 @@ When a new file is uploaded:
 
 ### Actual Test Result
 
-The following file was uploaded successfully:
+### Email Notification Screenshot
 
-```text
-Bucket Name: lucky-lambda-sns-2026-unique
-File Name: images.jpg
-```
+![Successful SNS Email Notification](screenshots/sns-email-notification.png)
 
 The email notification was successfully received in the subscribed email inbox.
 
